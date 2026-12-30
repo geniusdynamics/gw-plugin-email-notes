@@ -1,20 +1,20 @@
 "use client";
-import { confirmDestructive } from "@mailflare/plugin-sdk/host/components/ui/confirm-dialog";
+import { confirmDestructive } from "@genius/workspace-plugin-sdk/host/components/ui/confirm-dialog";
 
 import { useEffect, useRef, useState } from "react";
 import type { KeyboardEvent } from "react";
-import { ChevronDown, Mail, Note, PenLine, Trash2, X } from "@mailflare/plugin-sdk/host/components/icons";
-import { useLanguage } from "@mailflare/plugin-sdk/host/components/language-provider";
-import { ProgressiveAvatarImage } from "@mailflare/plugin-sdk/host/components/progressive-avatar-image";
-import { RichTextEditor } from "@mailflare/plugin-sdk/host/components/compose/rich-text-editor";
-import { htmlToPlainText } from "@mailflare/plugin-sdk/host/components/compose/rich-text-utils";
-import { Button } from "@mailflare/plugin-sdk/host/components/ui/button";
-import { Tooltip } from "@mailflare/plugin-sdk/host/components/ui/tooltip";
-import { getAvatarColorStyle } from "@mailflare/plugin-sdk/host/lib/avatar-colors";
-import { formatUserDate } from "@mailflare/plugin-sdk/host/lib/time/utils";
-import { cn } from "@mailflare/plugin-sdk/host/lib/utils";
-import type { ConversationNote } from "@mailflare/plugin-sdk/host/lib/notes/types";
-import { EmailHtmlRenderer } from "@mailflare/plugin-sdk/host/components/messages/email-html-renderer";
+import { ChevronDown, Mail, Note, PenLine, Trash2, X } from "@genius/workspace-plugin-sdk/host/components/icons";
+import { useLanguage } from "@genius/workspace-plugin-sdk/host/components/language-provider";
+import { ProgressiveAvatarImage } from "@genius/workspace-plugin-sdk/host/components/progressive-avatar-image";
+import { RichTextEditor } from "@genius/workspace-plugin-sdk/host/components/compose/rich-text-editor";
+import { htmlToPlainText } from "@genius/workspace-plugin-sdk/host/components/compose/rich-text-utils";
+import { Button } from "@genius/workspace-plugin-sdk/host/components/ui/button";
+import { Tooltip } from "@genius/workspace-plugin-sdk/host/components/ui/tooltip";
+import { getAvatarColorStyle } from "@genius/workspace-plugin-sdk/host/lib/avatar-colors";
+import { formatUserDate } from "@genius/workspace-plugin-sdk/host/lib/time/utils";
+import { cn } from "@genius/workspace-plugin-sdk/host/lib/utils";
+import type { ConversationNote } from "@genius/workspace-plugin-sdk/host/lib/notes/types";
+import { EmailHtmlRenderer } from "@genius/workspace-plugin-sdk/host/components/messages/email-html-renderer";
 import { useConversationNotes } from "./conversation-notes-context";
 import type { ConversationNotesProps } from "./conversation-notes-types";
 

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo } from "react";
-import type { PluginSlotProps } from "@mailflare/plugin-sdk/ui";
+import type { PluginSlotProps } from "@genius/workspace-plugin-sdk/ui";
 import { ConversationNotes } from "./conversation-notes";
 import { ConversationNotesProvider, useConversationNotes } from "./conversation-notes-context";
 

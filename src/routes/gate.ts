@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
-import { getEnv } from "@mailflare/plugin-sdk/host/lib/cloudflare";
-import { isPluginEnabled } from "@mailflare/plugin-sdk/host/lib/plugins/host";
+import { getEnv } from "@genius/workspace-plugin-sdk/host/lib/cloudflare";
+import { isPluginEnabled } from "@genius/workspace-plugin-sdk/host/lib/plugins/host";
 
 /** Answers 404 while the plugin is switched off. */
 export const notesGate =

@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
-import { isMissingTableError } from "@mailflare/plugin-sdk/host/lib/database-errors";
-import { deleteConversationNote, updateConversationNote } from "@mailflare/plugin-sdk/host/lib/notes/service";
+import { isMissingTableError } from "@genius/workspace-plugin-sdk/host/lib/database-errors";
+import { deleteConversationNote, updateConversationNote } from "@genius/workspace-plugin-sdk/host/lib/notes/service";
 import { loadNoteConversation, migrationRequired, noteChangeError, readNoteHtml } from "./utils";
 import { notesGate } from "./gate";
 

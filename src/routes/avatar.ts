@@ -1,6 +1,6 @@
-import { getEnv } from "@mailflare/plugin-sdk/host/lib/cloudflare";
-import { getAvatarImageResponse } from "@mailflare/plugin-sdk/host/lib/avatar-images";
-import { noteAuthorAvatarKey } from "@mailflare/plugin-sdk/host/lib/notes/service";
+import { getEnv } from "@genius/workspace-plugin-sdk/host/lib/cloudflare";
+import { getAvatarImageResponse } from "@genius/workspace-plugin-sdk/host/lib/avatar-images";
+import { noteAuthorAvatarKey } from "@genius/workspace-plugin-sdk/host/lib/notes/service";
 import { loadNoteConversation } from "./utils";
 import { notesGate } from "./gate";
 

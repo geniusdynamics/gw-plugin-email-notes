@@ -22,7 +22,7 @@
 		"repository": "coworkinc/plugin-email-notes"
 	},
 	"dependencies": {
-		"@mailflare/plugin-sdk": "*"
+		"@genius/workspace-plugin-sdk": "*"
 	},
 	"peerDependencies": {
 		"next": "*",

@@ -1,5 +1,5 @@
-import { AUTH_SESSION_CHANGED_EVENT, authFetch } from "@mailflare/plugin-sdk/host/lib/auth/client";
-import type { ConversationNote } from "@mailflare/plugin-sdk/host/lib/notes/types";
+import { AUTH_SESSION_CHANGED_EVENT, authFetch } from "@genius/workspace-plugin-sdk/host/lib/auth/client";
+import type { ConversationNote } from "@genius/workspace-plugin-sdk/host/lib/notes/types";
 
 const MAX_AGE = 30_000;
 const MAX_ENTRIES = 40;

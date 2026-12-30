@@ -1,4 +1,4 @@
-import { definePlugin } from "@mailflare/plugin-sdk";
+import { definePlugin } from "@genius/workspace-plugin-sdk";
 
 export default definePlugin({
 	id: "email-notes",

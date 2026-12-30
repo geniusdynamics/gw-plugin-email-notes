@@ -1,8 +1,8 @@
 "use client";
 
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
-import { authFetch } from "@mailflare/plugin-sdk/host/lib/auth/client";
-import type { ConversationNote } from "@mailflare/plugin-sdk/host/lib/notes/types";
+import { authFetch } from "@genius/workspace-plugin-sdk/host/lib/auth/client";
+import type { ConversationNote } from "@genius/workspace-plugin-sdk/host/lib/notes/types";
 import { changeCachedConversationNotes, fetchConversationNotes, peekConversationNotes, subscribeConversationNotes } from "./conversation-notes-cache";
 import type { ConversationNotesProviderProps, ConversationNotesState } from "./conversation-notes-types";
 

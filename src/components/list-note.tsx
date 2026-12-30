@@ -1,6 +1,6 @@
 "use client";
 
-import type { PluginSlotProps } from "@mailflare/plugin-sdk/ui";
+import type { PluginSlotProps } from "@genius/workspace-plugin-sdk/ui";
 import { MessageNotesPopover, NoteBadge } from "./message-notes-popover";
 
 export function ListNote({ messageId, conversationKey, count, preview, variant }: PluginSlotProps["mail.list.note"]) {

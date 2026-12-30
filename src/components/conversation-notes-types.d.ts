@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import type { ConversationNote } from "@mailflare/plugin-sdk/host/lib/notes/types";
+import type { ConversationNote } from "@genius/workspace-plugin-sdk/host/lib/notes/types";
 
 /** An email of the open conversation, named on the notes that are about it. */
 export type NoteEmail = {

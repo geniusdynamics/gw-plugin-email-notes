@@ -1,6 +1,6 @@
 "use client";
 
-import { definePluginUi } from "@mailflare/plugin-sdk/ui";
+import { definePluginUi } from "@genius/workspace-plugin-sdk/ui";
 import { ConversationSection } from "./components/conversation-section";
 import { ListNote } from "./components/list-note";
 

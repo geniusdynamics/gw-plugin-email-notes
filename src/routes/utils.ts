@@ -1,11 +1,11 @@
 import { NextResponse } from "next/server";
-import { getDb } from "@mailflare/plugin-sdk/host/db";
-import type { AppDatabase } from "@mailflare/plugin-sdk/host/db";
-import { getCurrentUser } from "@mailflare/plugin-sdk/host/lib/auth/cookies";
-import type { SessionUser } from "@mailflare/plugin-sdk/host/lib/auth/types";
-import { getEnv } from "@mailflare/plugin-sdk/host/lib/cloudflare";
-import { CONVERSATION_NOTE_MAX_LENGTH, conversationForUser } from "@mailflare/plugin-sdk/host/lib/notes/service";
-import type { NoteConversation } from "@mailflare/plugin-sdk/host/lib/notes/types";
+import { getDb } from "@genius/workspace-plugin-sdk/host/db";
+import type { AppDatabase } from "@genius/workspace-plugin-sdk/host/db";
+import { getCurrentUser } from "@genius/workspace-plugin-sdk/host/lib/auth/cookies";
+import type { SessionUser } from "@genius/workspace-plugin-sdk/host/lib/auth/types";
+import { getEnv } from "@genius/workspace-plugin-sdk/host/lib/cloudflare";
+import { CONVERSATION_NOTE_MAX_LENGTH, conversationForUser } from "@genius/workspace-plugin-sdk/host/lib/notes/service";
+import type { NoteConversation } from "@genius/workspace-plugin-sdk/host/lib/notes/types";
 
 export type LoadedNoteConversation = {
 	user: SessionUser;

@@ -3,8 +3,8 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import type { MouseEvent, SyntheticEvent } from "react";
 import { createPortal } from "react-dom";
-import { Note } from "@mailflare/plugin-sdk/host/components/icons";
-import { useLanguage } from "@mailflare/plugin-sdk/host/components/language-provider";
+import { Note } from "@genius/workspace-plugin-sdk/host/components/icons";
+import { useLanguage } from "@genius/workspace-plugin-sdk/host/components/language-provider";
 import { ConversationNotesProvider, useConversationNotes } from "./conversation-notes-context";
 import { NotesBody } from "./conversation-notes";
 
